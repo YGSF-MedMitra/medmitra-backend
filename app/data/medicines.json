@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Paracetamol",
+    "description": "Used for fever and pain relief",
+    "category": "Pain Relief"
+  },
+  {
+    "name": "Cetirizine",
+    "description": "Used for allergy and cold",
+    "category": "Allergy"
+  },
+  {
+    "name": "Azithromycin",
+    "description": "Antibiotic used for bacterial infections",
+    "category": "Antibiotic"
+  },
+  {
+    "name": "Omeprazole",
+    "description": "Used for acidity and stomach ulcers",
+    "category": "Gastro"
+  },
+  {
+    "name": "Amoxicillin",
+    "description": "Used for bacterial infections",
+    "category": "Antibiotic"
+  }
+]

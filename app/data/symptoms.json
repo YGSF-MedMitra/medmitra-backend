@@ -1,0 +1,22 @@
+[
+  {
+    "symptom": "fever",
+    "description": "high body temperature"
+  },
+  {
+    "symptom": "headache",
+    "description": "pain in head"
+  },
+  {
+    "symptom": "cold",
+    "description": "runny nose and sneezing"
+  },
+  {
+    "symptom": "chest pain",
+    "description": "pain or pressure in chest"
+  },
+  {
+    "symptom": "cough",
+    "description": "persistent throat irritation"
+  }
+]
